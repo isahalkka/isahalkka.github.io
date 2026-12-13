@@ -2,8 +2,8 @@
   "schema": 1,
   "country": "KR",
   "currency": "KRW",
-  "version": 12,
-  "effectiveFrom": "2026-10-30",
+  "version": 13,
+  "effectiveFrom": "2026-12-07",
   "tables": {
     "gradeLabels": {
       "order": {
@@ -36,12 +36,6 @@
         "value": {
           "status": "decided",
           "decidedOn": "2026-10-03",
-          "previousDraft": {
-            "safe": "안전",
-            "ok": "보통",
-            "tight": "빡빡",
-            "risk": "위험"
-          },
           "otherCandidate": {
             "safe": "여유",
             "ok": "보통",
@@ -760,12 +754,12 @@
     },
     "rates": {
       "conversionRateDefault": {
-        "value": 0.05,
+        "value": 0.0525,
         "unit": "fraction",
         "source": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
         "sourceTitle": "한국은행 기준금리 추이 + 주택임대차보호법 시행령 제9조 (계산값)",
-        "asOf": "2026-10-02",
-        "effectiveFrom": "2026-08-27"
+        "asOf": "2026-12-08",
+        "effectiveFrom": "2026-11-26"
       },
       "conversionRateCapFormula": {
         "value": {
@@ -797,15 +791,19 @@
         "effectiveFrom": "2020-09-29"
       },
       "bokBaseRate": {
-        "value": 0.03,
+        "value": 0.0325,
         "unit": "fraction",
         "source": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
-        "sourceTitle": "한국은행 기준금리 추이",
-        "asOf": "2026-10-02",
-        "effectiveFrom": "2026-08-27"
+        "sourceTitle": "한국은행 기준금리 추이 (+ 한국은행 공보 2026-11-08호 「통화정책방향」, 2026-11-26)",
+        "asOf": "2026-12-08",
+        "effectiveFrom": "2026-11-26"
       },
       "bokBaseRateHistory": {
         "value": [
+          {
+            "from": "2026-11-26",
+            "rate": 0.0325
+          },
           {
             "from": "2026-08-27",
             "rate": 0.03
@@ -817,46 +815,42 @@
           {
             "from": "2025-05-29",
             "rate": 0.025
-          },
-          {
-            "from": "2025-02-25",
-            "rate": 0.0275
           }
         ],
         "unit": "fraction",
         "source": "https://www.bok.or.kr/portal/singl/baseRate/list.do?dataSeCd=01&menuNo=200643",
         "sourceTitle": "한국은행 기준금리 추이",
-        "asOf": "2026-10-02",
-        "effectiveFrom": "2026-08-27"
+        "asOf": "2026-12-08",
+        "effectiveFrom": "2026-11-26"
       },
       "opportunityRateDefault": {
-        "value": 0.0345,
+        "value": 0.0362,
         "unit": "fraction",
-        "source": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/121Y002/M/202608/202609/BEABAA2",
-        "sourceTitle": "한국은행 ECOS 121Y002 「1.3.3.1.1. 예금은행 수신금리(신규취급액 기준)」 BEABAA2 저축성수신 — 2026년 9월분(잠정치), 2026-10-29 공표(한국은행 「2026년 9월 금융기관 가중평균금리」)",
-        "asOf": "2026-11-02",
-        "effectiveFrom": "2026-10-29"
+        "source": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/121Y002/M/202609/202610/BEABAA2",
+        "sourceTitle": "한국은행 ECOS 121Y002 「1.3.3.1.1. 예금은행 수신금리(신규취급액 기준)」 BEABAA2 저축성수신 — 2026년 10월분(잠정치), 2026-11-25 공표(한국은행 「2026년 10월 금융기관 가중평균금리」)",
+        "asOf": "2026-12-08",
+        "effectiveFrom": "2026-11-25"
       },
       "mortgageRateDefault": {
-        "value": 0.0488,
+        "value": 0.0498,
         "unit": "fraction",
-        "source": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/121Y006/M/202608/202609/BECBLA0302",
-        "sourceTitle": "한국은행 ECOS 121Y006 「1.3.3.2.1. 예금은행 대출금리(신규취급액 기준)」 BECBLA0302 주택담보대출 — 2026년 9월분(잠정치), 2026-10-29 공표(한국은행 「2026년 9월 금융기관 가중평균금리」)",
-        "asOf": "2026-11-02",
-        "effectiveFrom": "2026-10-29"
+        "source": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/121Y006/M/202609/202610/BECBLA0302",
+        "sourceTitle": "한국은행 ECOS 121Y006 「1.3.3.2.1. 예금은행 대출금리(신규취급액 기준)」 BECBLA0302 주택담보대출 — 2026년 10월분(잠정치), 2026-11-25 공표(한국은행 「2026년 10월 금융기관 가중평균금리」)",
+        "asOf": "2026-12-08",
+        "effectiveFrom": "2026-11-25"
       },
       "jeonseLoanRateDefault": {
-        "value": 0.0457,
+        "value": 0.0463,
         "unit": "fraction",
-        "source": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/121Y006/M/202608/202609/BECBLA03041",
-        "sourceTitle": "한국은행 ECOS 121Y006 「1.3.3.2.1. 예금은행 대출금리(신규취급액 기준)」 BECBLA03041 전세자금대출(상위 BECBLA0304 보증대출) — 2026년 9월분(잠정치), 2026-10-29 공표(한국은행 「2026년 9월 금융기관 가중평균금리」)",
-        "asOf": "2026-11-02",
-        "effectiveFrom": "2026-10-29"
+        "source": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/121Y006/M/202609/202610/BECBLA03041",
+        "sourceTitle": "한국은행 ECOS 121Y006 「1.3.3.2.1. 예금은행 대출금리(신규취급액 기준)」 BECBLA03041 전세자금대출(상위 BECBLA0304 보증대출) — 2026년 10월분(잠정치), 2026-11-25 공표(한국은행 「2026년 10월 금융기관 가중평균금리」)",
+        "asOf": "2026-12-08",
+        "effectiveFrom": "2026-11-25"
       },
       "marketRateDefaultsBasis": {
         "value": {
-          "dataMonth": "2026-09",
-          "publishedOn": "2026-10-29",
+          "dataMonth": "2026-10",
+          "publishedOn": "2026-11-25",
           "provisional": true,
           "basis": "예금은행 신규취급액 기준 가중평균금리(연%)",
           "ecosValueDivisor": 100,
@@ -881,23 +875,23 @@
             }
           ],
           "nextPublication": {
-            "dataMonth": "2026-10",
-            "at": "2026-11-25T12:00+09:00"
+            "dataMonth": "2026-11",
+            "at": "2026-12-29T12:00+09:00"
           }
         },
         "unit": "text",
-        "source": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11066053&menuNo=201264",
-        "sourceTitle": "한국은행 보도자료 「2026년 9월 금융기관 가중평균금리」(통화금융, 등록일 2026.10.29, 12:00 공표, 담당 금융통계팀) — 게시판 게시물 nttId=11066053, 첨부 PDF /fileSrc/portal/a8db896d3641418882e9a8250048fed3/2/cfc9dcc67c584e5d87132d515fdc73b4.pdf (+ ECOS StatisticSearch 121Y002·121Y006의 202609 행, 다음 공표: 한국은행 통계종류별 공표일정 2026; 인용 출처 KDI 경제정보센터 게재본 num=288715)",
-        "asOf": "2026-11-02",
-        "effectiveFrom": "2026-10-29"
+        "source": "https://www.bok.or.kr/portal/bbs/B0000501/view.do?nttId=11066953&menuNo=201264",
+        "sourceTitle": "한국은행 보도자료 「2026년 10월 금융기관 가중평균금리」(통화금융통계, 공보 2026-11-21호, 등록일 2026.11.25, 12:00 공표, 담당 금융통계팀) — 게시판 게시물 nttId=11066953, 첨부 PDF /fileSrc/portal/849a9fffe7454aebb101a33d0c4108ca/2/30fe8e31c00b4067b592552ca50e5e60.pdf (+ ECOS StatisticSearch 121Y002·121Y006의 202610 행, 다음 공표: 한국은행 통계종류별 공표일정 2026)",
+        "asOf": "2026-12-08",
+        "effectiveFrom": "2026-11-25"
       },
       "opportunityRateAltPureSavingsDeposit": {
-        "value": 0.0339,
+        "value": 0.0356,
         "unit": "fraction",
-        "source": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/121Y002/M/202608/202609/BEABAA21",
-        "sourceTitle": "한국은행 ECOS 121Y002 「1.3.3.1.1. 예금은행 수신금리(신규취급액 기준)」 BEABAA21 순수저축성예금 — 2026년 9월분(잠정치), 2026-10-29 공표(한국은행 「2026년 9월 금융기관 가중평균금리」)",
-        "asOf": "2026-11-02",
-        "effectiveFrom": "2026-10-29"
+        "source": "https://ecos.bok.or.kr/api/StatisticSearch/sample/json/kr/1/10/121Y002/M/202609/202610/BEABAA21",
+        "sourceTitle": "한국은행 ECOS 121Y002 「1.3.3.1.1. 예금은행 수신금리(신규취급액 기준)」 BEABAA21 순수저축성예금 — 2026년 10월분(잠정치), 2026-11-25 공표(한국은행 「2026년 10월 금융기관 가중평균금리」)",
+        "asOf": "2026-12-08",
+        "effectiveFrom": "2026-11-25"
       }
     },
     "incomeNet": {
@@ -4306,17 +4300,17 @@
       "npsRegionalRate": {
         "value": 0.095,
         "unit": "fraction",
-        "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=280269&efYd=20260617",
-        "sourceTitle": "국민연금법 법률 제20903호(2025.4.2. 공포, 2026.1.1. 시행) 부칙 제4조(연금보험료에 관한 특례) 제2항 — 현행 국민연금법 [법률 제21203호]에 수록 (+ 제88조제4항 본인 부담)",
-        "asOf": "2026-10-04",
+        "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291347&efYd=20261020",
+        "sourceTitle": "국민연금법 법률 제20903호(2025.4.2. 공포, 2026.1.1. 시행) 부칙 제4조(연금보험료에 관한 특례) 제2항 — 현행 국민연금법 [법률 제22096호]에 수록 (+ 제88조제4항 본인 부담)",
+        "asOf": "2026-12-08",
         "effectiveFrom": "2026-01-01"
       },
       "nhisRegionalRate": {
         "value": 0.0719,
         "unit": "fraction",
-        "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289701&efYd=20261001",
-        "sourceTitle": "국민건강보험법 시행령 [대통령령 제36675호, 2026. 10. 1. 시행] 제44조(보험료율 및 재산보험료부과점수당 금액) 제1항 (+ 부칙 <대통령령 제35931호, 2025.12.23.> 제1조 단서·제2조)",
-        "asOf": "2026-10-04",
+        "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=292081&efYd=20261201",
+        "sourceTitle": "국민건강보험법 시행령 [대통령령 제36867호, 2026. 12. 1. 시행] 제44조(보험료율 및 재산보험료부과점수당 금액) 제1항 (+ 부칙 <대통령령 제35931호, 2025.12.23.> 제1조 단서·제2조)",
+        "asOf": "2026-12-08",
         "effectiveFrom": "2026-01-01"
       },
       "nhisRegionalMonthlyBounds": {
@@ -4657,9 +4651,9 @@
           }
         },
         "unit": "KRW",
-        "source": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290841&chrClsCd=010202&urlMode=lsInfoP&efYd=20261001&ancYnChk=0",
-        "sourceTitle": "소득세법 시행령 [대통령령 제36737호, 2026. 10. 1. 시행] 제143조제4항(제2호나목: 직전 과세기간 수입금액, 수리 및 기타 개인서비스업 중 인적용역 3천600만원) · 제208조제5항제2호다목(해당 과세기간 수입금액, 수리 및 기타 개인서비스업 7천500만원)",
-        "asOf": "2026-10-04"
+        "source": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292131&chrClsCd=010202&urlMode=lsInfoP&efYd=20261203&ancYnChk=0",
+        "sourceTitle": "소득세법 시행령 [대통령령 제36878호, 2026. 12. 3. 시행] 제143조제4항(제2호나목: 직전 과세기간 수입금액, 수리 및 기타 개인서비스업 중 인적용역 3천600만원) · 제208조제5항제2호다목(해당 과세기간 수입금액, 수리 및 기타 개인서비스업 7천500만원)",
+        "asOf": "2026-12-08"
       },
       "standardExpenseRateMultiplier": {
         "value": {
@@ -5086,8 +5080,8 @@
         },
         "unit": "text",
         "source": "https://www.law.go.kr/법령/전남광주통합특별시%20설치를%20위한%20특별법/제11조",
-        "sourceTitle": "전남광주통합특별시 설치를 위한 특별법 (법률 제21620호, 시행 2026.11.13, 현행) 제7조·제11조",
-        "asOf": "2026-12-01"
+        "sourceTitle": "전남광주통합특별시 설치를 위한 특별법 (법률 제21750호, 시행 2026.12.3, 현행) 제7조·제11조",
+        "asOf": "2026-12-08"
       },
       "residentialUseRule": {
         "value": {
@@ -5611,8 +5605,8 @@
         },
         "unit": "KRW",
         "source": "https://www.law.go.kr/lsLinkProc.do?lsNm=지방세법%20시행령&joNo=002802&mode=10",
-        "sourceTitle": "지방세법 시행령 제28조의2 [시행 2026.10.1, 대통령령 제36736호] 및 부칙(대통령령 제35477호, 2025.4.29) - 국가법령정보센터",
-        "asOf": "2026-10-02",
+        "sourceTitle": "지방세법 시행령 제28조의2 [시행 2026.12.3, 대통령령 제36878호] 및 부칙(대통령령 제35477호, 2025.4.29) - 국가법령정보센터",
+        "asOf": "2026-12-08",
         "effectiveFrom": "2025-01-02"
       },
       "temporaryTwoHomesDisposalPeriod": {
@@ -5892,8 +5886,8 @@
         },
         "unit": "text, date (경계), KRW (standardValue·acquisitionPrice), ㎡ (exclusiveAreaSqm), years·days (경계)",
         "source": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=282559",
-        "sourceTitle": "지방세법 [법률 제21308호] 제13조의3제4호, 부칙 <법률 제17474호, 2020.8.12.> 제3조·제7조 + 지방세법 시행령 [대통령령 제36736호, 2026. 10. 1. 시행] 제28조의4제6항제3호·제4호·제8호·제9호, 제28조의5제1항",
-        "asOf": "2026-10-04",
+        "sourceTitle": "지방세법 [법률 제21308호] 제13조의3제4호, 부칙 <법률 제17474호, 2020.8.12.> 제3조·제7조 + 지방세법 시행령 [대통령령 제36878호, 2026. 12. 3. 시행] 제28조의4제6항제3호·제4호·제8호·제9호, 제28조의5제1항",
+        "asOf": "2026-12-08",
         "effectiveFrom": "2020-08-12"
       },
       "upcomingFirstHomeReliefOfficetel": {
@@ -6124,8 +6118,8 @@
         },
         "unit": "fraction",
         "source": "https://www.law.go.kr/lsLinkProc.do?lsNm=지방세법%20시행령&joNo=010900&mode=10",
-        "sourceTitle": "지방세법 시행령 제109조 [시행 2026.10.1, 대통령령 제36736호]; 부칙 <대통령령 제36364호, 2026.5.29>; 지방세법 제110조① - 국가법령정보센터",
-        "asOf": "2026-10-02",
+        "sourceTitle": "지방세법 시행령 제109조 [시행 2026.12.3, 대통령령 제36878호]; 부칙 <대통령령 제36364호, 2026.5.29>; 지방세법 제110조① - 국가법령정보센터",
+        "asOf": "2026-12-08",
         "effectiveFrom": "2026-06-01"
       },
       "baseCapFormula": {
@@ -6148,8 +6142,8 @@
         "value": 0.05,
         "unit": "fraction",
         "source": "https://www.law.go.kr/lsLinkProc.do?lsNm=지방세법%20시행령&joNo=010902&mode=10",
-        "sourceTitle": "지방세법 시행령 제109조의2 [시행 2026.10.1, 대통령령 제36736호] - 국가법령정보센터",
-        "asOf": "2026-10-02",
+        "sourceTitle": "지방세법 시행령 제109조의2 [시행 2026.12.3, 대통령령 제36878호] - 국가법령정보센터",
+        "asOf": "2026-12-08",
         "effectiveFrom": "2024-05-28"
       },
       "urbanAreaRate": {
@@ -6265,9 +6259,9 @@
           }
         },
         "unit": "years (holdingYears·residenceYears), count (householdHomesOnSaleDate), date (acquisitionDate)",
-        "source": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290841&chrClsCd=010202&urlMode=lsInfoP&efYd=20261001&ancYnChk=0",
-        "sourceTitle": "소득세법 시행령 [시행 2026. 10. 1.] [대통령령 제36737호, 2026. 9. 30., 일부개정] 제154조제1항·제5항·제6항 + 부칙 <대통령령 제28293호, 2017. 9. 19.> 제2조",
-        "asOf": "2026-10-03"
+        "source": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292131&chrClsCd=010202&urlMode=lsInfoP&efYd=20261203&ancYnChk=0",
+        "sourceTitle": "소득세법 시행령 [시행 2026. 12. 3.] [대통령령 제36878호, 2026. 12. 1., 타법개정] 제154조제1항·제5항·제6항 + 부칙 <대통령령 제28293호, 2017. 9. 19.> 제2조",
+        "asOf": "2026-12-08"
       },
       "temporaryTwoHomes": {
         "value": {
@@ -6294,9 +6288,9 @@
           "threeYearsKeptIf": "2026-08-03 이전에 조정대상지역 신규 주택(취득할 수 있는 권리 포함)을 취득했거나 매매계약을 맺고 계약금을 낸 사실이 증명되는 경우"
         },
         "unit": "years (yearsFromOldToNewAcquisition·sellOldHomeWithinYears), date (twoYearRuleAppliesIf)",
-        "source": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=290841&chrClsCd=010202&urlMode=lsInfoP&efYd=20261001&ancYnChk=0",
-        "sourceTitle": "소득세법 시행령 [시행 2026. 10. 1.] [대통령령 제36737호, 2026. 9. 30.] 제155조제1항제1호·제2호 + 부칙 제1조·제2조",
-        "asOf": "2026-10-03",
+        "source": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=292131&chrClsCd=010202&urlMode=lsInfoP&efYd=20261203&ancYnChk=0",
+        "sourceTitle": "소득세법 시행령 [시행 2026. 12. 3.] [대통령령 제36878호, 2026. 12. 1., 타법개정] 제155조제1항제1호·제2호 + 부칙 <대통령령 제36737호, 2026. 9. 30.> 제1조·제2조",
+        "asOf": "2026-12-08",
         "effectiveFrom": "2026-10-01"
       },
       "housingDefinition": {
@@ -6313,8 +6307,8 @@
         },
         "unit": "text, boolean",
         "source": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=280405&chrClsCd=010202&urlMode=lsInfoP&efYd=20260701&ancYnChk=0",
-        "sourceTitle": "소득세법 [법률 제21221호, 2026. 7. 1. 시행] 제88조제7호 + 소득세법 시행령 [대통령령 제36737호, 2026. 10. 1. 시행] 제152조의4",
-        "asOf": "2026-10-04"
+        "sourceTitle": "소득세법 [법률 제21221호, 2026. 7. 1. 시행] 제88조제7호 + 소득세법 시행령 [대통령령 제36878호, 2026. 12. 3. 시행] 제152조의4",
+        "asOf": "2026-12-08"
       }
     },
     "landlordTax": {
@@ -6334,8 +6328,8 @@
         },
         "unit": "KRW (standardPrice), count (homesOwned)",
         "source": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=280405&chrClsCd=010202&urlMode=lsInfoP&efYd=20260701&ancYnChk=0",
-        "sourceTitle": "소득세법 [시행 2026. 7. 1.] [법률 제21221호] 제12조제2호나목 + 소득세법 시행령 [대통령령 제36737호] 제8조의2제3항제4호·제5항",
-        "asOf": "2026-10-03"
+        "sourceTitle": "소득세법 [시행 2026. 7. 1.] [법률 제21221호] 제12조제2호나목 + 소득세법 시행령 [대통령령 제36878호] 제8조의2제3항제4호·제5항",
+        "asOf": "2026-12-08"
       }
     },
     "leaseReporting": {
@@ -7371,8 +7365,7 @@
           },
           "appliesTo": "2026-10-30 보증신청 건부터(미성년 임대인 연대보증은 신규 보증신청 건부터)",
           "productPageCheckedOn": "2026-11-02",
-          "productPageReflected": false,
-          "productPageNote": "HUG 상품 페이지(igdr000001.jsp)는 2026-11-02에도 상품명 '전세보증금반환보증', 보증금액 '보증한도내에서 보증신청인이 신청한 금액', '② 선순위채권이 주택가액의 60% 이내일 것(주택가액 = 주택가격*담보인정비율)' 문구 그대로 — 담보인정비율 90%·보증금 상한 수도권 7억/그 외 5억·보증료율 0.097~0.211%도 그대로"
+          "productPageReflected": false
         },
         "unit": "text",
         "source": "https://www.khug.or.kr/hug/web/cs/no/csno000001.jsp?id=16&mode=S&currentPage=1&articleId=38384",
@@ -8401,53 +8394,53 @@
       },
       "fuelPriceNationalAvg": {
         "value": {
-          "priceDate": "2026-10-25",
-          "gasolineRegular": 1855.68,
-          "diesel": 1841.7,
-          "gasolinePremium": 2397.4,
-          "kerosene": 1571.42
+          "priceDate": "2026-12-07",
+          "gasolineRegular": 1852.55,
+          "diesel": 1840.32,
+          "gasolinePremium": 2304.9,
+          "kerosene": 1567.41
         },
         "unit": "KRW/L",
         "source": "https://www.opinet.co.kr/user/dopospdrg/dopOsPdrgSelect.do",
         "sourceTitle": "오피넷 > 국내유가통계 > 주유소 > 제품별 평균판매가격",
-        "asOf": "2026-10-26",
-        "effectiveFrom": "2026-10-25"
+        "asOf": "2026-12-08",
+        "effectiveFrom": "2026-12-07"
       },
       "fuelPriceSeoulAvg": {
         "value": {
-          "priceDate": "2026-10-25",
-          "gasolineRegular": 1901.66,
-          "diesel": 1883.99,
-          "gasolinePremium": 2457.1,
-          "kerosene": 1695.4
+          "priceDate": "2026-12-07",
+          "gasolineRegular": 1896.58,
+          "diesel": 1880.32,
+          "gasolinePremium": 2365.17,
+          "kerosene": 1713.99
         },
         "unit": "KRW/L",
         "source": "https://www.opinet.co.kr/user/dopospdrg/dopOsPdrgAreaView.do",
         "sourceTitle": "오피넷 > 국내유가통계 > 주유소 > 지역별 평균판매가격",
-        "asOf": "2026-10-26",
-        "effectiveFrom": "2026-10-25"
+        "asOf": "2026-12-08",
+        "effectiveFrom": "2026-12-07"
       },
       "fuelPriceCapContext": {
         "value": {
-          "round": 11,
+          "round": 12,
           "gasoline": 1784,
           "diesel": 1773,
           "kerosene": 1380,
-          "from": "2026-10-17",
+          "from": "2026-11-14",
           "durationWeeks": 4,
-          "announcedOn": "2026-10-16",
+          "announcedOn": "2026-11-13",
           "fuelTaxCut": {
             "gasoline": 0.15,
             "diesel": 0.25,
             "lpgButane": 0.25,
-            "extendedThrough": "2026-11-30"
+            "extendedThrough": "2027-01-31"
           }
         },
         "unit": "KRW/L",
-        "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156785525",
-        "sourceTitle": "산업통상부 보도참고자료 「11차 최고가격, 10차 수준으로 동결」(2026-10-16, 대한민국 정책브리핑 전재 — 첨부 PDF); 유류세 인하 부분은 정책브리핑 '유류세 인하 11월 말까지 연장…10차 석유 최고가격 동결'(관계부처합동, 2026-09-18, newsId=148972202)",
-        "asOf": "2026-10-26",
-        "effectiveFrom": "2026-10-17"
+        "source": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156789230",
+        "sourceTitle": "산업통상부 보도참고자료 「12차 최고가격, 11차 수준으로 동결」(2026-11-13, 대한민국 정책브리핑 전재 — 첨부 PDF); 유류세 인하 연장은 발표 기준 — 정책브리핑 '유류세 인하 2개월 연장…휘발유 15%·경유 25% 인하 유지'(재정경제부, 2026-11-11, newsId=148975482). 연장을 정한 시행령 조문은 판 14에서 더한다",
+        "asOf": "2026-12-08",
+        "effectiveFrom": "2026-11-14"
       },
       "carFuelEfficiencyOfficial": {
         "value": {
@@ -8465,26 +8458,26 @@
           "fuelPriceSource": "오피넷 고시 유가(출장 시작일)"
         },
         "unit": "km/L",
-        "source": "https://www.mpm.go.kr/mpm/info/resultPay/payBoard/?boardId=bbs_0000000000000035&mode=view&cntId=692",
-        "sourceTitle": "인사혁신처 — 2026 공무원보수 등의 업무지침(인사혁신처예규 제204호, 2026-01-22) 제9장 공무원여비업무 처리기준",
-        "asOf": "2026-10-02",
+        "source": "https://www.mpm.go.kr/mpm/info/resultPay/payBoard/?boardId=bbs_0000000000000035&mode=view&cntId=695",
+        "sourceTitle": "인사혁신처 — 2026 공무원보수 등의 업무지침(인사혁신처예규 제226호, 2026-10-01) 제9장 공무원여비업무 처리기준",
+        "asOf": "2026-12-08",
         "effectiveFrom": "2026-01-22"
       },
       "carFuelCostPerKmDerived": {
         "value": {
-          "priceDate": "2026-10-25",
-          "gasoline": 155.0,
-          "diesel": 147.1,
-          "hybrid": 120.7,
+          "priceDate": "2026-12-07",
+          "gasoline": 154.8,
+          "diesel": 147.0,
+          "hybrid": 120.5,
           "evPublic50to100kW": 62.4,
           "evPublicSlowUnder30kW": 56.5,
-          "gasolineSeoulPrice": 158.9
+          "gasolineSeoulPrice": 158.4
         },
         "unit": "KRW/km",
         "source": "https://www.opinet.co.kr/user/dopospdrg/dopOsPdrgSelect.do",
         "sourceTitle": "파생 계산 (오피넷 제품별 평균판매가격 ÷ 인사혁신처 표준 연비)",
-        "asOf": "2026-10-26",
-        "effectiveFrom": "2026-10-25"
+        "asOf": "2026-12-08",
+        "effectiveFrom": "2026-12-07"
       },
       "evPublicChargingRate": {
         "value": [
@@ -8793,16 +8786,16 @@
       },
       "engineCarCostPerKm": {
         "value": {
-          "fuelPricePerL": 1855.68,
+          "fuelPricePerL": 1852.55,
           "kmPerL": 11.97,
           "fuel": "gasolineRegular",
           "basis": "nationalAvg"
         },
         "unit": "KRW/L (fuelPricePerL), km/L (kmPerL)",
         "source": "https://www.opinet.co.kr/user/dopospdrg/dopOsPdrgSelect.do",
-        "sourceTitle": "오피넷 > 국내유가통계 > 주유소 > 제품별 평균판매가격 (2026-10-25 보통휘발유 전국 평균) ÷ 인사혁신처 2026 공무원보수 등의 업무지침 제9장 표준 연비(휘발유 11.97km/L) — 엔진용 재기재",
-        "asOf": "2026-10-26",
-        "effectiveFrom": "2026-10-25",
+        "sourceTitle": "오피넷 > 국내유가통계 > 주유소 > 제품별 평균판매가격 (2026-12-07 보통휘발유 전국 평균) ÷ 인사혁신처 2026 공무원보수 등의 업무지침 제9장 표준 연비(휘발유 11.97km/L) — 엔진용 재기재",
+        "asOf": "2026-12-08",
+        "effectiveFrom": "2026-12-07",
         "restatesRefs": [
           "transportDefaults.fuelPriceNationalAvg",
           "transportDefaults.carFuelEfficiencyOfficial"
